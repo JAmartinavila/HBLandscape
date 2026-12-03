@@ -1,0 +1,50 @@
+# Sensitive study data must remain local (GPS tracks, nests, attack sites, spatial layers).
+# Never commit these, even to a private repo intended to be released publicly later.
+/data/**
+!/data/
+!/data/gps_raw/
+!/data/inputs/
+!/data/spatial/
+!/data/model/
+!/data/reference/
+!/data/derived/
+!/data/gps_raw/.gitkeep
+!/data/inputs/.gitkeep
+!/data/spatial/.gitkeep
+!/data/model/.gitkeep
+!/data/reference/.gitkeep
+!/data/derived/.gitkeep
+
+# Historical QGIS projects and scripts can contain precise nest positions and paths.
+/reference/**
+!/reference/.gitkeep
+
+# Discrepancy-level audit contains precise GPS locations; keep locally.
+/docs/diferencias_buffer_qgis_comprobacion_python.csv
+
+# Generated artifacts
+/outputs/**
+!/outputs/.gitkeep
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+.DS_Store
+Thumbs.db
+*.gpkg-journal
+*.sqlite-journal
+*.zip
+
+# Defensive exclusions for inadvertent root-level data export
+*.shp
+*.shx
+*.dbf
+*.prj
+*.qgz
+*.gpkg
+*.tif
+*.tiff
+*.rds
+*.rda
+*.RData
